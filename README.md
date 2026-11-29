@@ -1,5 +1,8 @@
 # 津梁（jinliang）— agentic 收编版
 
+![upstream](https://github.com/transitive-bullshit/agentic) · license `NOASSERTION` · community preservation fork
+
+
 > 原项目：[transitive-bullshit/agentic](https://github.com/transitive-bullshit/agentic)（18,078★）· Your API ⇒ Paid MCP. Instantly.。
 
 本仓为上游归档后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。
